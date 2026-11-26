@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#FFB323"/>
+  <defs>
+    <path id="tooth" d="M211 140 L224 90 Q226 80 236 80 H276 Q286 80 288 90 L301 140 Z"/>
+  </defs>
+  <g fill="#7138C9">
+    <circle cx="256" cy="256" r="138"/>
+    <use xlink:href="#tooth"/>
+    <use xlink:href="#tooth" transform="rotate(45 256 256)"/>
+    <use xlink:href="#tooth" transform="rotate(90 256 256)"/>
+    <use xlink:href="#tooth" transform="rotate(135 256 256)"/>
+    <use xlink:href="#tooth" transform="rotate(180 256 256)"/>
+    <use xlink:href="#tooth" transform="rotate(225 256 256)"/>
+    <use xlink:href="#tooth" transform="rotate(270 256 256)"/>
+    <use xlink:href="#tooth" transform="rotate(315 256 256)"/>
+  </g>
+  <circle cx="256" cy="256" r="80" fill="#FFB323"/>
+  <circle cx="256" cy="256" r="48" fill="#CE267B"/>
+</svg>

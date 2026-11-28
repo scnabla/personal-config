@@ -62,13 +62,15 @@ scnterm show-keys
 | 打开启动菜单 | `Alt + L` |
 | 打开中文命令面板 | `Ctrl + Shift + P` |
 | 重新加载配置 | `Ctrl + Shift + R` |
-| SSH 常用目录菜单 | `Alt + P`，需要支持该功能的 ScnTerm |
+| 本地与 SSH 常用目录菜单 | `Alt + P`，需要支持该功能的 ScnTerm |
 
 鼠标选中文字后自动复制，右键粘贴，`Ctrl + 左键` 打开链接。关闭窗口、标签页和窗格时保留确认。
 
 ## SSH 与串口
 
-SSH 默认关闭。在 `ssh.lua` 中填写服务器信息并开启 `ssh_enabled`，通过 `Alt + L` 选择连接；配置中不保存密码。
+支持本地目录菜单的版本可在本地 Bash 或 Zsh 提示符按 `Alt + P`，收藏和切换目录时保留当前输入。Zsh 的启用方式见 [常用目录说明](https://github.com/scnabla/scnterm/blob/personal/docs/directory-menu.md)。
+
+SSH 默认关闭。在 `ssh.lua` 中填写服务器信息并开启 `ssh_enabled`，通过 `Alt + L` 选择连接；配置中不保存密码。在支持保留输入的 ScnTerm 版本中，新连接的远端 Bash 4.4+ 和 Zsh 也可使用 `Alt + P` 添加和切换目录，继续编辑当前命令。
 
 串口默认关闭。在 `serial.lua` 中填写设备路径和通信参数，再开启 `serial_enabled`。示例路径为 `/dev/ttyUSB0`，示例波特率为 1500000；按实际设备修改，优先使用 `/dev/serial/by-id/` 中的稳定路径。当前用户需要具备设备读写权限。
 

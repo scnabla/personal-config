@@ -209,7 +209,7 @@ wezterm.on('augment-command-palette', function(window, pane)
   add('终端：重置当前终端状态', act.ResetTerminal)
   -- 目录菜单动作及兼容检查由 keys.lua 提供。
   if keys.directory_menu_action then
-    add('SSH：常用目录', keys.directory_menu_action)
+    add('终端：常用目录', keys.directory_menu_action)
   end
 
   -- ----- [08.2] 编辑与搜索 -----

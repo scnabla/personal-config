@@ -28,8 +28,8 @@ if [[ "$source_dir" != "$config_dir" ]]; then
 fi
 temp_config="$config_dir/config.ghostty.tmp-$$"
 while IFS= read -r line || [[ -n "$line" ]]; do
-  if [[ "$line" == 'background-image = imgs/saber.jpg' ]]; then
-    printf 'background-image = %s/imgs/saber.jpg\n' "$config_dir"
+  if [[ "$line" == 'background-image = imgs/bg2.jpg' ]]; then
+    printf 'background-image = %s/imgs/bg2.jpg\n' "$config_dir"
   else
     printf '%s\n' "$line"
   fi

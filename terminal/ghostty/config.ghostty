@@ -1,15 +1,15 @@
 # 字体使用 Nerd Font 显示色块箭头与图标
-font-family = JetBrainsMono Nerd Font Mono
-font-size = 14
+font-family = JetBrainsMono NFM
+font-size = 13
 
 # 背景不透明度：1 为完全不透明
 background-opacity = 1
 
 # 背景图居中铺满，降低图片不透明度以保持文字清晰
-background-image = imgs/saber.jpg
+background-image = imgs/bg2.jpg
 background-image-position = center
 background-image-fit = cover
-background-image-opacity = 0.15
+background-image-opacity = 0.20
 
 # 文字与窗口边缘的距离
 window-padding-x = 12
@@ -45,10 +45,10 @@ keybind = ctrl+shift+arrow_up=goto_split:up
 keybind = ctrl+shift+arrow_down=goto_split:down
 
 # 与 Windows WezTerm 统一：按方向调整窗格大小
-keybind = ctrl+alt+shift+arrow_left=resize_split:left,10
-keybind = ctrl+alt+shift+arrow_right=resize_split:right,10
-keybind = ctrl+alt+shift+arrow_up=resize_split:up,10
-keybind = ctrl+alt+shift+arrow_down=resize_split:down,10
+keybind = ctrl+alt+shift+arrow_left=resize_split:left,40
+keybind = ctrl+alt+shift+arrow_right=resize_split:right,40
+keybind = ctrl+alt+shift+arrow_up=resize_split:up,40
+keybind = ctrl+alt+shift+arrow_down=resize_split:down,40
 
 # 向终端内程序传递鼠标事件，保留 Codex 滚轮操作
 mouse-reporting = true
